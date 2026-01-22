@@ -11,6 +11,7 @@ import Image from 'next/image';
 import { AudioWaveform, FileText, Image as ImageIcon, Activity, Search as SearchIcon, Filter } from 'lucide-react';
 import { Badge } from './ui/badge';
 import { Popover, PopoverContent, PopoverTrigger } from './ui/popover';
+import { ClientOnly } from './client-only';
 
 const modalityIcons = {
   image: <ImageIcon className="h-5 w-5 text-muted-foreground" />,
@@ -142,7 +143,9 @@ export function SearchView({ allResults }: { allResults: SearchResult[] }) {
               <p className="text-sm text-muted-foreground">{result.content}</p>
             </CardContent>
             <div className="p-4 pt-0 flex items-center justify-between text-xs text-muted-foreground">
-              <span>{new Date(result.timestamp).toLocaleString()}</span>
+              <ClientOnly>
+                <span>{new Date(result.timestamp).toLocaleString()}</span>
+              </ClientOnly>
               <Badge variant={result.urgency === 'High' ? 'destructive' : result.urgency === 'Medium' ? 'secondary' : 'default'} className="capitalize">{result.urgency}</Badge>
             </div>
           </Card>
