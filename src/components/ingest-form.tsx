@@ -122,9 +122,9 @@ export function IngestForm() {
                 render={({ field }) => (
                   <FormItem>
                     <FormLabel>
-                      {dataType === 'image' &amp;&amp; 'Image File'}
-                      {dataType === 'audio' &amp;&amp; 'Audio File'}
-                      {dataType === 'sensor' &amp;&amp; 'Sensor Data File'}
+                      {dataType === 'image' && 'Image File'}
+                      {dataType === 'audio' && 'Audio File'}
+                      {dataType === 'sensor' && 'Sensor Data File'}
                     </FormLabel>
                     <FormControl>
                       <Input type="file" onChange={(e) => field.onChange(e.target.files)} />

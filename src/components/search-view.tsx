@@ -38,7 +38,7 @@ export function SearchView({ allResults }: { allResults: SearchResult[] }) {
       const queryMatch = query ? item.content.toLowerCase().includes(query.toLowerCase()) || item.location.toLowerCase().includes(query.toLowerCase()) : true;
       const modalityMatch = filters.modalities.length > 0 ? filters.modalities.includes(item.modality) : true;
       const urgencyMatch = filters.urgencies.length > 0 ? filters.urgencies.includes(item.urgency) : true;
-      return queryMatch &amp;&amp; modalityMatch &amp;&amp; urgencyMatch;
+      return queryMatch && modalityMatch && urgencyMatch;
     });
     setSearchResults(filtered);
   };
@@ -70,7 +70,7 @@ export function SearchView({ allResults }: { allResults: SearchResult[] }) {
                 className="w-full pl-10"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                onKeyDown={(e) => e.key === 'Enter' &amp;&amp; handleSearch()}
+                onKeyDown={(e) => e.key === 'Enter' && handleSearch()}
               />
             </div>
            
@@ -127,7 +127,7 @@ export function SearchView({ allResults }: { allResults: SearchResult[] }) {
               {modalityIcons[result.modality]}
             </CardHeader>
             <CardContent className="flex-grow">
-              {result.imageUrl &amp;&amp; (
+              {result.imageUrl && (
                 <div className="mb-4">
                   <Image
                     alt={result.content}
