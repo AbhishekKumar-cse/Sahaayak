@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "landing-hero",
+      "description": "A command center for disaster response",
+      "imageUrl": "https://images.unsplash.com/photo-1717344211310-29dd0e80e24b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkaXNhc3RlciUyMHJlc3BvbnNlJTIwY29tbWFuZC1jZW50ZXJ8ZW58MHx8fHwxNzY5MDY0MTgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "disaster response command-center"
+    },
+    {
+      "id": "dashboard-map",
+      "description": "An aerial map of a disaster area",
+      "imageUrl": "https://images.unsplash.com/photo-1603651206093-0625ae0b9fdf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkaXNhc3RlciUyMG1hcCUyMGFlcmlhbHxlbnwwfHx8fDE3NjkwNjQxODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "disaster map aerial"
+    },
+    {
+      "id": "flood-image-1",
+      "description": "A flooded street with partially submerged cars",
+      "imageUrl": "https://images.unsplash.com/photo-1657069343999-39722b95f1d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmbG9vZGVkJTIwc3RyZWV0fGVufDB8fHx8MTc2OTA2NDE4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flooded street"
+    },
+    {
+      "id": "flood-image-2",
+      "description": "A rescue boat navigating through a flooded city",
+      "imageUrl": "https://images.unsplash.com/photo-1592816857540-8cdbf2a4332f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyZXNjdWUlMjBib2F0fGVufDB8fHx8MTc2OTA2NDE4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rescue boat"
+    }
+  ]
 }
