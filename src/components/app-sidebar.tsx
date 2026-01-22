@@ -39,9 +39,7 @@ export function AppSidebar() {
     <>
       <SidebarHeader>
         <div className="flex items-center gap-2">
-            <Button variant="ghost" size="icon" className="md:hidden">
-              <SidebarTrigger><PanelLeft /></SidebarTrigger>
-            </Button>
+            <SidebarTrigger className="md:hidden" />
             <Bot className="w-6 h-6 text-primary" />
             <h1 className="text-lg font-semibold text-primary">Sahaayak</h1>
         </div>
